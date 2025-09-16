@@ -1,24 +1,20 @@
 {
-  "invoiceId": "INV-2025-04567",
+  "invoiceName": "22334455",
   "customerId": "CUST-987654",
   "billingPeriod": "2025-08-01 to 2025-08-31",
   "issueDate": "2025-09-01",
   "dueDate": "2025-09-27",
-  "totalAmount": 74.90,
-  "currency": "EUR",
+  "totalAmount": 749,
+  "currency": "NOK",
   "status": "Pending",
   "items": [
     {
-      "description": "TV Basic Package - 60 channels",
+      "description": "Rikspakken",
       "amount": 39.90
     },
     {
-      "description": "Sports Add-On",
+      "description": "Fleksipakken",
       "amount": 20.00
-    },
-    {
-      "description": "Movie On-Demand Rental: 'Inception'",
-      "amount": 15.00
     }
   ]
 }
